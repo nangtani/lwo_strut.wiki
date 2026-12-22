@@ -611,10 +611,12 @@ Root
         NZOM { zoom[F4] }
 
         The zoom level of the node editor.
-    Disabled
+    State
         NSTA { state[U2] }
 
-        1 == node evaluation disabled, otherwise 0.
+        1 == node evaluation enabled, otherwise 0.
+
+        Correction: the original page has this the other way round, as "1 == node evaluation disabled". The node editor page of the LightWave 11.6 SDK has 0 as disabled and 1 as enabled, and that is what files have.
 
 Version
     NVER { version[I4] }
